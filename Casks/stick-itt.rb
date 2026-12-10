@@ -1,6 +1,6 @@
 cask "stick-itt" do
-  version "0.1.1"
-  sha256 "6ec7a669353a977a57a8e3601e827f5b4ba41ad31c73eeffea82dffff97ddda0"
+  version "0.2.0"
+  sha256 "5ac1b27a5ddfd7723510efecf307286057ba85ecaad21efe6e0a990d76c80410"
 
   url "https://github.com/shiv122/stickitt/releases/download/v#{version}/Stick-itt-#{version}-macos.zip",
       verified: "github.com/shiv122/stickitt/"
